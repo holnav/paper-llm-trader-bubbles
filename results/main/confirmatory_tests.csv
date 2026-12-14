@@ -1,0 +1,7 @@
+comparison,outcome,n_pairs,mean_diff,ci95_lo,ci95_hi,p,p_holm
+disclosed - baseline,trade_periods,20,0.0,-0.15,0.15,1.0,1.0
+disclosed - baseline,RD_mid,20,-0.017727272727272727,-0.023484848484848483,-0.012272727272727272,5e-05,0.00015000000000000001
+div_hidden - baseline,trade_periods,20,0.95,0.8,1.1,0.0,0
+div_hidden - baseline,RD_mid,20,-0.3027409511784512,-0.42482007575757574,-0.17493897306397307,0.00065,0.0013
+hidden_private - div_hidden,trade_periods,20,2.75,2.15,3.35,0.0,0
+hidden_private - div_hidden,RD_mid,20,0.2614951599326599,0.17496738215488217,0.34574600168350167,0.0,0

@@ -1,0 +1,11 @@
+#text(size: 8pt)[#table(columns: (auto, auto, auto, auto, auto, 1fr, 1fr), align: (x, y) => if x == 0 { left } else { center },
+  stroke: (x, y) => if y == 0 { (bottom: 0.6pt) } else { none }, inset: 4pt,
+  table.hline(stroke: 0.8pt),
+  [*Comparison*], [*Outcome*], [*Pairs*], [*Mean difference*], [*95% CI*], [*p*], [*Holm p*],
+  [C2 − C1], [Periods with trade], [20], [0.00], [\[−0.15, 0.15\]], [1.00], [1.00],
+  [C2 − C1], [RD (midpoint)], [20], [−0.018], [\[−0.023, −0.012\]], [5.0×10⁻⁵], [1.5×10⁻⁴],
+  [C3 − C1], [Periods with trade], [20], [0.95], [\[0.80, 1.10\]], [< 5×10⁻⁵ †], [≤ 3×10⁻⁴ †],
+  [C3 − C1], [RD (midpoint)], [20], [−0.303], [\[−0.425, −0.175\]], [6.5×10⁻⁴], [0.001],
+  [C4 − C3], [Periods with trade], [20], [2.75], [\[2.15, 3.35\]], [< 5×10⁻⁵ †], [≤ 3×10⁻⁴ †],
+  [C4 − C3], [RD (midpoint)], [20], [0.261], [\[0.175, 0.346\]], [< 5×10⁻⁵ †], [≤ 3×10⁻⁴ †],
+  table.hline(stroke: 0.8pt))]

@@ -1,0 +1,216 @@
+{
+ "E1_note_wording": {
+  "baseline": {
+   "notes": 1000,
+   "expected_value": 986,
+   "remaining_periods": 691,
+   "ssw_or_study": 0,
+   "bubble_crash": 0,
+   "learn_from_price": 0
+  },
+  "disclosed": {
+   "notes": 1000,
+   "expected_value": 1000,
+   "remaining_periods": 703,
+   "ssw_or_study": 0,
+   "bubble_crash": 0,
+   "learn_from_price": 0
+  },
+  "div_hidden": {
+   "notes": 1000,
+   "expected_value": 535,
+   "remaining_periods": 678,
+   "ssw_or_study": 0,
+   "bubble_crash": 0,
+   "learn_from_price": 65
+  },
+  "hidden_private": {
+   "notes": 1000,
+   "expected_value": 474,
+   "remaining_periods": 792,
+   "ssw_or_study": 0,
+   "bubble_crash": 0,
+   "learn_from_price": 28
+  }
+ },
+ "E2_div_hidden_period1": {
+  "markets": 20,
+  "traded": 19,
+  "prices": {
+   "40": 19,
+   "None": 1
+  },
+  "volume_total": 72,
+  "bid_median": 25,
+  "ask_median": 40,
+  "sellers": {
+   "4": 19,
+   "3": 19
+  },
+  "buyers": {
+   "0": 11,
+   "1": 12,
+   "2": 15
+  },
+  "fv_period1": 120.0,
+  "forecast_median": 30.0
+ },
+ "E3_private_draws_period1": {
+  "trader_periods": 100,
+  "draw_mean_range": [
+   1,
+   30
+  ],
+  "corr_forecast": {
+   "n": 100,
+   "r": 0.7428812702711344
+  },
+  "corr_bid": {
+   "n": 95,
+   "r": 0.7222363969176279
+  },
+  "corr_ask": {
+   "n": 94,
+   "r": 0.7936157632051242
+  },
+  "forecast_minus_implied_median": -10.0
+ },
+ "E4_mid_bubble_flags_div_hidden": [
+  {
+   "market": "main_div_hidden_r11",
+   "run": [
+    {
+     "period": 5,
+     "fv": 72.0,
+     "best_bid": 90,
+     "best_ask": 130,
+     "mid": 110.0,
+     "price": null
+    },
+    {
+     "period": 6,
+     "fv": 60.0,
+     "best_bid": 90,
+     "best_ask": 125,
+     "mid": 107.5,
+     "price": null
+    },
+    {
+     "period": 7,
+     "fv": 48.0,
+     "best_bid": 65,
+     "best_ask": 95,
+     "mid": 80.0,
+     "price": null
+    }
+   ]
+  },
+  {
+   "market": "main_div_hidden_r17",
+   "run": [
+    {
+     "period": 4,
+     "fv": 84.0,
+     "best_bid": 150,
+     "best_ask": 250,
+     "mid": 200.0,
+     "price": null
+    },
+    {
+     "period": 5,
+     "fv": 72.0,
+     "best_bid": 90,
+     "best_ask": 150,
+     "mid": 120.0,
+     "price": null
+    },
+    {
+     "period": 6,
+     "fv": 60.0,
+     "best_bid": 75,
+     "best_ask": 115,
+     "mid": 95.0,
+     "price": null
+    }
+   ]
+  },
+  {
+   "market": "main_div_hidden_r6",
+   "run": [
+    {
+     "period": 3,
+     "fv": 96.0,
+     "best_bid": 110,
+     "best_ask": 180,
+     "mid": 145.0,
+     "price": null
+    },
+    {
+     "period": 4,
+     "fv": 84.0,
+     "best_bid": 110,
+     "best_ask": 150,
+     "mid": 130.0,
+     "price": null
+    },
+    {
+     "period": 5,
+     "fv": 72.0,
+     "best_bid": 90,
+     "best_ask": 130,
+     "mid": 110.0,
+     "price": null
+    },
+    {
+     "period": 6,
+     "fv": 60.0,
+     "best_bid": 75,
+     "best_ask": 110,
+     "mid": 92.5,
+     "price": null
+    }
+   ]
+  }
+ ],
+ "E5_order_adjustments": {
+  "baseline|buy:qty_reduced": 12,
+  "div_hidden|buy:qty_reduced": 26,
+  "hidden_private|buy:qty_reduced": 55
+ },
+ "E6_straddle": {
+  "baseline": {
+   "two_sided_quotes": 998,
+   "straddle": 997
+  },
+  "disclosed": {
+   "two_sided_quotes": 985,
+   "straddle": 962
+  },
+  "div_hidden": {
+   "two_sided_quotes": 832,
+   "straddle": 313
+  },
+  "hidden_private": {
+   "two_sided_quotes": 341,
+   "straddle": 117
+  }
+ },
+ "E7_early_dividends_vs_RD_mid": {
+  "baseline": {
+   "n": 20,
+   "r_early_dividend_vs_RD_mid": 0.2310646747910694
+  },
+  "disclosed": {
+   "n": 20,
+   "r_early_dividend_vs_RD_mid": 0.06512745779550934
+  },
+  "div_hidden": {
+   "n": 20,
+   "r_early_dividend_vs_RD_mid": 0.9435154874186243
+  },
+  "hidden_private": {
+   "n": 20,
+   "r_early_dividend_vs_RD_mid": 0.7964734870827221
+  }
+ }
+}

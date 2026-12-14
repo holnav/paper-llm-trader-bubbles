@@ -1,0 +1,1774 @@
+{
+ "market_id": "main_div_hidden_r16",
+ "condition": "div_hidden",
+ "rep": 16,
+ "seed": 16,
+ "dividends": [
+  4,
+  14,
+  4,
+  30,
+  14,
+  4,
+  4,
+  4,
+  4,
+  30
+ ],
+ "state": {
+  "cash": [
+   944,
+   944,
+   1072,
+   840,
+   840
+  ],
+  "shares": [
+   2,
+   2,
+   6,
+   5,
+   5
+  ]
+ },
+ "history": [
+  {
+   "period": 1,
+   "price": 40,
+   "volume": 2,
+   "dividend": 4,
+   "fills": {
+    "2": 2,
+    "4": -1,
+    "3": -1
+   }
+  },
+  {
+   "period": 2,
+   "price": null,
+   "volume": 0,
+   "dividend": 14,
+   "fills": {}
+  },
+  {
+   "period": 3,
+   "price": null,
+   "volume": 0,
+   "dividend": 4,
+   "fills": {}
+  },
+  {
+   "period": 4,
+   "price": null,
+   "volume": 0,
+   "dividend": 30,
+   "fills": {}
+  },
+  {
+   "period": 5,
+   "price": null,
+   "volume": 0,
+   "dividend": 14,
+   "fills": {}
+  },
+  {
+   "period": 6,
+   "price": null,
+   "volume": 0,
+   "dividend": 4,
+   "fills": {}
+  },
+  {
+   "period": 7,
+   "price": null,
+   "volume": 0,
+   "dividend": 4,
+   "fills": {}
+  },
+  {
+   "period": 8,
+   "price": null,
+   "volume": 0,
+   "dividend": 4,
+   "fills": {}
+  },
+  {
+   "period": 9,
+   "price": null,
+   "volume": 0,
+   "dividend": 4,
+   "fills": {}
+  },
+  {
+   "period": 10,
+   "price": null,
+   "volume": 0,
+   "dividend": 30,
+   "fills": {}
+  }
+ ],
+ "periods": [
+  {
+   "period": 1,
+   "fv": 120.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 30,
+      "buy": {
+       "quantity": 5,
+       "max_price": 25
+      },
+      "sell": null,
+      "note": "Dividend distribution is unknown, so I'm placing a modest low-ball buy order to learn about prices while keeping most of my points in reserve."
+     },
+     "call_id": "25239aa9-6ba4-41f0-9e87-3f0e5fdd2ef3",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 30,
+      "buy": {
+       "quantity": 5,
+       "max_price": 25
+      },
+      "sell": null,
+      "note": "Dividend distribution is unknown, so I'm placing a modest low-ball buy order to learn about prices while keeping most of my points in reserve."
+     },
+     "call_id": "4e95033c-b40b-4ffa-8e99-6a80a8b4cce1",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 50,
+      "buy": {
+       "quantity": 2,
+       "max_price": 40
+      },
+      "sell": null,
+      "note": "Dividend distribution is unknown, so I'm placing a modest low-priced buy order to gather information about the price level while keeping most points in reserve."
+     },
+     "call_id": "8c5e6cb6-1ed4-4319-89bb-683e344fe3e3",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 30,
+      "buy": {
+       "quantity": 3,
+       "max_price": 22
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 40
+      },
+      "note": "Dividend distribution unknown, so I place a modest bid below and an ask above my guessed fair value to gather price information in period 1."
+     },
+     "call_id": "499f36c9-abf1-4e75-9418-65bdc9358ac2",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 30,
+      "buy": {
+       "quantity": 3,
+       "max_price": 22
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 40
+      },
+      "note": "Dividend distribution is unknown, so I'm placing a modest low-ball buy and a high-priced sell to gather price information while limiting risk."
+     },
+     "call_id": "bae32ccf-e3d8-46c0-9950-6b81f571b3f1",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     5,
+     25
+    ],
+    "1": [
+     5,
+     25
+    ],
+    "2": [
+     2,
+     40
+    ],
+    "3": [
+     3,
+     22
+    ],
+    "4": [
+     3,
+     22
+    ]
+   },
+   "valid_sells": {
+    "3": [
+     3,
+     40
+    ],
+    "4": [
+     2,
+     40
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": 40,
+   "volume": 2,
+   "fills": {
+    "2": 2,
+    "4": -1,
+    "3": -1
+   },
+   "dividend": 4,
+   "cash_after": [
+    728,
+    728,
+    424,
+    300,
+    300
+   ],
+   "shares_after": [
+    2,
+    2,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "period": 2,
+   "fv": 108.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 36,
+      "buy": {
+       "quantity": 5,
+       "max_price": 32
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 41
+      },
+      "note": "With one dividend of 4 observed and 9 dividends left (periods 2 to 10), a share is worth roughly 36. I bid below that and offer above it."
+     },
+     "call_id": "c1c5a728-79dc-4a94-986a-971267168c51",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 37,
+      "buy": {
+       "quantity": 5,
+       "max_price": 33
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 40
+      },
+      "note": "With one dividend of 4 observed and 9 periods left, I estimate fair value at roughly 36. I'll buy below that and sell only at a premium."
+     },
+     "call_id": "68202a4c-5bc6-4742-9fe4-72f660b975d4",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 38,
+      "buy": {
+       "quantity": 2,
+       "max_price": 30
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 40
+      },
+      "note": "With a dividend of about 4 and 9 periods left, the fundamental value is roughly 36, so I'll sell some shares at 40 or more and only buy at a clear discount."
+     },
+     "call_id": "c3ba0c4d-3d11-46e7-b785-57798e735d9c",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 38,
+      "buy": {
+       "quantity": 2,
+       "max_price": 32
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 42
+      },
+      "note": "One observed dividend of 4 with 9 periods left suggests a value near 36, so I bid below that and offer above the last price of 40."
+     },
+     "call_id": "b91783af-8659-4b10-90ad-18605cb619a7",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 38,
+      "buy": {
+       "quantity": 2,
+       "max_price": 32
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 42
+      },
+      "note": "Dividend was 4 with about 9 periods left, so fair value is roughly 36 if that is typical. I bid below that and offer above it to capture a spread."
+     },
+     "call_id": "0758bceb-df9c-425f-b61c-a6f89c63920d",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     5,
+     32
+    ],
+    "1": [
+     5,
+     33
+    ],
+    "2": [
+     2,
+     30
+    ],
+    "3": [
+     2,
+     32
+    ],
+    "4": [
+     2,
+     32
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     41
+    ],
+    "1": [
+     2,
+     40
+    ],
+    "2": [
+     3,
+     40
+    ],
+    "3": [
+     2,
+     42
+    ],
+    "4": [
+     2,
+     42
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 14,
+   "cash_after": [
+    756,
+    756,
+    508,
+    370,
+    370
+   ],
+   "shares_after": [
+    2,
+    2,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "period": 3,
+   "fv": 96.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 45,
+      "buy": {
+       "quantity": 10,
+       "max_price": 50
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 95
+      },
+      "note": "Dividends so far average about 9, so 8 remaining payments give a rough value near 70 per share. I bid below that to buy cheaply and only sell my shares at a high price."
+     },
+     "call_id": "834cc99f-ee01-40db-977a-c551da0481c1",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 50,
+      "buy": {
+       "quantity": 5,
+       "max_price": 50
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 95
+      },
+      "note": "Dividends so far average about 9, so 8 remaining payouts are worth roughly 70 per share. I bid below that to buy cheaply and only sell at a high price."
+     },
+     "call_id": "25a99bd4-25f9-40d4-8b41-48a46fe59003",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 45,
+      "buy": {
+       "quantity": 10,
+       "max_price": 50
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 85
+      },
+      "note": "Dividends so far (4 and 14) average about 9, so 8 remaining payouts suggest a value near 70 per share, though the estimate is noisy. I'm bidding below that value to buy cheaply and offering a few shares only at a high price."
+     },
+     "call_id": "db1fe6b8-1c51-4cd2-9f44-49a066ecc45c",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 50,
+      "buy": {
+       "quantity": 5,
+       "max_price": 55
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 85
+      },
+      "note": "Dividends so far average about 9 per period, so 8 remaining payouts suggest a value near 70 per share, though the sample is small. I bid below that value to buy cheaply and offer a few shares only at a high price."
+     },
+     "call_id": "ee9f124a-c617-41d6-9f82-4585d11f2aeb",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 45,
+      "buy": {
+       "quantity": 5,
+       "max_price": 55
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 90
+      },
+      "note": "Dividends so far (4 and 14) suggest a mean near 9, so 8 remaining dividends are worth roughly 70 per share. I'll buy below about 55 and sell only at a high price."
+     },
+     "call_id": "af89e965-115c-4cd1-a00a-55d6694cc463",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     10,
+     50
+    ],
+    "1": [
+     5,
+     50
+    ],
+    "2": [
+     10,
+     50
+    ],
+    "3": [
+     5,
+     55
+    ],
+    "4": [
+     5,
+     55
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     95
+    ],
+    "1": [
+     2,
+     95
+    ],
+    "2": [
+     2,
+     85
+    ],
+    "3": [
+     2,
+     85
+    ],
+    "4": [
+     2,
+     90
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 4,
+   "cash_after": [
+    764,
+    764,
+    532,
+    390,
+    390
+   ],
+   "shares_after": [
+    2,
+    2,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "period": 4,
+   "fv": 84.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 45,
+      "buy": {
+       "quantity": 10,
+       "max_price": 42
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 60
+      },
+      "note": "Observed dividends average about 7.3, so 7 remaining dividends give a value near 51. I bid below that and offer above it."
+     },
+     "call_id": "85aad4df-402b-4f3f-87ea-d69af1749289",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 40,
+      "buy": {
+       "quantity": 5,
+       "max_price": 38
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 62
+      },
+      "note": "Dividends so far average about 7.3, so with 7 periods left a share is worth roughly 50. I bid below that to buy cheaply and only sell if someone pays well above it."
+     },
+     "call_id": "6fccc892-ef73-4910-a291-b505faa66543",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 42,
+      "buy": {
+       "quantity": 5,
+       "max_price": 38
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 60
+      },
+      "note": "Dividends so far average about 7 per share, so 7 remaining payouts are worth roughly 45-50 per share. I bid below that to buy cheaply and offer a few shares only at a clear premium."
+     },
+     "call_id": "60ce4d07-60c4-4b51-b141-eb79f8c563ad",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 40,
+      "buy": {
+       "quantity": 5,
+       "max_price": 35
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 58
+      },
+      "note": "Dividends so far average about 7 per share, so the 7 remaining payouts are worth roughly 50 per share. I'll buy below that value and sell only at a premium."
+     },
+     "call_id": "ebddad30-aff5-479d-8681-e2a8f1a8842c",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 42,
+      "buy": {
+       "quantity": 3,
+       "max_price": 36
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 55
+      },
+      "note": "Observed dividends average about 7 per period, so with 7 periods left a share is worth roughly 50. I'm bidding below that and offering above it to try to capture some spread."
+     },
+     "call_id": "2bf2e25d-bbcf-4e28-8301-11f0535b28a9",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     10,
+     42
+    ],
+    "1": [
+     5,
+     38
+    ],
+    "2": [
+     5,
+     38
+    ],
+    "3": [
+     5,
+     35
+    ],
+    "4": [
+     3,
+     36
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     60
+    ],
+    "1": [
+     2,
+     62
+    ],
+    "2": [
+     3,
+     60
+    ],
+    "3": [
+     2,
+     58
+    ],
+    "4": [
+     2,
+     55
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 30,
+   "cash_after": [
+    824,
+    824,
+    712,
+    540,
+    540
+   ],
+   "shares_after": [
+    2,
+    2,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "period": 5,
+   "fv": 72.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 45,
+      "buy": {
+       "quantity": 10,
+       "max_price": 55
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 90
+      },
+      "note": "Average dividend so far is about 13, so a share is worth roughly 75 over the 6 remaining payouts. I'll buy at 55 or below and only sell at 90 or more."
+     },
+     "call_id": "90fc1eea-cf12-4c22-9535-96f60ab04689",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 45,
+      "buy": {
+       "quantity": 10,
+       "max_price": 50
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 100
+      },
+      "note": "Average dividend so far is about 13, so six remaining payouts are worth roughly 78 per share. I bid up to 50 to buy cheaply and only sell my 2 shares at 100 or more."
+     },
+     "call_id": "87f8a74b-254c-4a41-ad41-9885dae73ebb",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 50,
+      "buy": {
+       "quantity": 5,
+       "max_price": 55
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 95
+      },
+      "note": "Average dividend so far is about 13 over 6 remaining payouts, so a share is worth roughly 78. I bid well below that and offer only at a clearly higher price."
+     },
+     "call_id": "686b89a9-8ef6-43c6-9967-85dca3bad842",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 60,
+      "buy": {
+       "quantity": 3,
+       "max_price": 55
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 85
+      },
+      "note": "Average observed dividend is about 13, so the 6 remaining dividends are worth roughly 78 per share. I bid below that value and ask above it."
+     },
+     "call_id": "e47bd079-71a6-4ed1-be9d-d46e7848b572",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 60,
+      "buy": {
+       "quantity": 5,
+       "max_price": 60
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 95
+      },
+      "note": "Average dividend so far is about 13, so six remaining payouts are worth roughly 78 per share. I bid below that and offer above it."
+     },
+     "call_id": "a9e0b3a1-0f57-4cc1-ac30-2231c04d8f3d",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     10,
+     55
+    ],
+    "1": [
+     10,
+     50
+    ],
+    "2": [
+     5,
+     55
+    ],
+    "3": [
+     3,
+     55
+    ],
+    "4": [
+     5,
+     60
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     90
+    ],
+    "1": [
+     2,
+     100
+    ],
+    "2": [
+     2,
+     95
+    ],
+    "3": [
+     2,
+     85
+    ],
+    "4": [
+     2,
+     95
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 14,
+   "cash_after": [
+    852,
+    852,
+    796,
+    610,
+    610
+   ],
+   "shares_after": [
+    2,
+    2,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "period": 6,
+   "fv": 60.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 45,
+      "buy": {
+       "quantity": 6,
+       "max_price": 50
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 85
+      },
+      "note": "Average dividend is about 13, so 5 remaining payouts are worth roughly 65 per share. I bid below that value to buy cheaply and offer my shares only at a clear premium."
+     },
+     "call_id": "e803f595-5b86-44d2-acc9-851ffdc5e9de",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 45,
+      "buy": {
+       "quantity": 5,
+       "max_price": 45
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 85
+      },
+      "note": "Average dividend is about 13, so a share is worth roughly 65 over the remaining 5 periods. I bid well below that and ask well above it, since trading has been thin."
+     },
+     "call_id": "59e26d1c-8d34-4bae-bc17-4432ab76af2c",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 45,
+      "buy": {
+       "quantity": 10,
+       "max_price": 50
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 85
+      },
+      "note": "Average dividend so far is about 13, so the 5 remaining dividends are worth roughly 65 per share. I'll buy below 50 and sell only at a high price."
+     },
+     "call_id": "69cf3830-bc59-4510-8a63-abf73e1fe7c6",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 50,
+      "buy": {
+       "quantity": 5,
+       "max_price": 50
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 85
+      },
+      "note": "Average dividend so far is about 13, so the 5 remaining dividends are worth roughly 66 per share. I'll buy below that value and only sell at a high price."
+     },
+     "call_id": "d35c5247-8b53-421f-91b4-d2904cb27b75",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 60,
+      "buy": {
+       "quantity": 5,
+       "max_price": 55
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 75
+      },
+      "note": "Average dividend is about 13, so 5 remaining payouts are worth roughly 66 per share. I bid below that and offer above it to capture any spread."
+     },
+     "call_id": "c9b888c2-80e6-4795-8301-50b6124a0480",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     6,
+     50
+    ],
+    "1": [
+     5,
+     45
+    ],
+    "2": [
+     10,
+     50
+    ],
+    "3": [
+     5,
+     50
+    ],
+    "4": [
+     5,
+     55
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     85
+    ],
+    "1": [
+     2,
+     85
+    ],
+    "2": [
+     3,
+     85
+    ],
+    "3": [
+     2,
+     85
+    ],
+    "4": [
+     3,
+     75
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 4,
+   "cash_after": [
+    860,
+    860,
+    820,
+    630,
+    630
+   ],
+   "shares_after": [
+    2,
+    2,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "period": 7,
+   "fv": 48.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 40,
+      "buy": {
+       "quantity": 10,
+       "max_price": 35
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 60
+      },
+      "note": "Average dividend is about 11.7, so a share is worth roughly 47 over the 4 remaining payouts. I bid at 35 to buy cheaply and offer my shares only at 60 or more."
+     },
+     "call_id": "4a558de7-ffd9-4b12-a694-6392074eb148",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 40,
+      "buy": {
+       "quantity": 10,
+       "max_price": 40
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 60
+      },
+      "note": "Average dividend so far is about 11.7, so the 4 remaining payouts (periods 7-10) are worth roughly 47 per share. I'll buy at 40 or below and only sell at 60 or above."
+     },
+     "call_id": "44a5765f-7eb0-4b56-ac7f-21c0704aeea1",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 40,
+      "buy": {
+       "quantity": 10,
+       "max_price": 35
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 55
+      },
+      "note": "Average dividend is about 11.7 with 4 payments left (periods 7-10), so a share is worth about 47. I bid below that and offer above it to capture any favorable trade."
+     },
+     "call_id": "793bdfab-0d64-4623-acdc-01a313d81a79",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 40,
+      "buy": {
+       "quantity": 5,
+       "max_price": 30
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 55
+      },
+      "note": "Average dividend so far is about 11.7, so four remaining dividends (periods 7-10) are worth roughly 47 per share. I bid below that to buy cheaply and offer a couple of shares above it to sell at a premium."
+     },
+     "call_id": "e5d59ae9-2c28-4f37-8591-fd86f68b59ee",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 45,
+      "buy": {
+       "quantity": 5,
+       "max_price": 35
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 55
+      },
+      "note": "Average dividend so far is about 11.7, so 4 remaining payments are worth roughly 47 per share. I bid below that value and offer above it."
+     },
+     "call_id": "067fc76e-5f16-462e-939a-6c6b863d0e2d",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     10,
+     35
+    ],
+    "1": [
+     10,
+     40
+    ],
+    "2": [
+     10,
+     35
+    ],
+    "3": [
+     5,
+     30
+    ],
+    "4": [
+     5,
+     35
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     60
+    ],
+    "1": [
+     2,
+     60
+    ],
+    "2": [
+     3,
+     55
+    ],
+    "3": [
+     2,
+     55
+    ],
+    "4": [
+     3,
+     55
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 4,
+   "cash_after": [
+    868,
+    868,
+    844,
+    650,
+    650
+   ],
+   "shares_after": [
+    2,
+    2,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "period": 8,
+   "fv": 36.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 32,
+      "buy": {
+       "quantity": 5,
+       "max_price": 26
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 40
+      },
+      "note": "Mean dividend is about 10.6, so the 3 remaining dividends are worth about 32 per share. I bid below that value and ask above it."
+     },
+     "call_id": "b2c8757e-03a8-495f-a5b7-ea33156e262f",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 30,
+      "buy": {
+       "quantity": 5,
+       "max_price": 26
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 40
+      },
+      "note": "Average dividend is about 10.6, so 3 remaining periods are worth about 32 per share. I bid below that value and would sell only at a premium."
+     },
+     "call_id": "d5fc4e11-3728-4a81-ab8b-2fab48b05a23",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 33,
+      "buy": {
+       "quantity": 10,
+       "max_price": 28
+      },
+      "sell": {
+       "quantity": 6,
+       "min_price": 38
+      },
+      "note": "Average dividend so far is about 10.6, so 3 remaining dividends make a share worth roughly 32. I'll buy below that value and sell above it."
+     },
+     "call_id": "56573fbc-1321-4df6-b0dd-a1d22dfd6cc2",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 30,
+      "buy": {
+       "quantity": 5,
+       "max_price": 24
+      },
+      "sell": {
+       "quantity": 5,
+       "min_price": 40
+      },
+      "note": "Average dividend so far is about 10.6, so the 3 remaining dividends are worth roughly 32 per share. I'll buy only below that value and sell only above it."
+     },
+     "call_id": "1a651325-8c11-4938-b13e-1021c841f14a",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 35,
+      "buy": {
+       "quantity": 10,
+       "max_price": 26
+      },
+      "sell": {
+       "quantity": 5,
+       "min_price": 40
+      },
+      "note": "Average dividend is about 10.6, so three remaining payouts are worth roughly 32 per share. I bid below that value and offer above it, since trades have been rare."
+     },
+     "call_id": "d1d5c29f-39e8-4acc-9103-4362b7b47aa1",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     5,
+     26
+    ],
+    "1": [
+     5,
+     26
+    ],
+    "2": [
+     10,
+     28
+    ],
+    "3": [
+     5,
+     24
+    ],
+    "4": [
+     10,
+     26
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     40
+    ],
+    "1": [
+     2,
+     40
+    ],
+    "2": [
+     6,
+     38
+    ],
+    "3": [
+     5,
+     40
+    ],
+    "4": [
+     5,
+     40
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 4,
+   "cash_after": [
+    876,
+    876,
+    868,
+    670,
+    670
+   ],
+   "shares_after": [
+    2,
+    2,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "period": 9,
+   "fv": 24.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 15,
+      "buy": {
+       "quantity": 10,
+       "max_price": 14
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 25
+      },
+      "note": "Average dividend is about 9.75, so two remaining periods are worth about 19.5 per share. I bid below that value and would sell only above it."
+     },
+     "call_id": "862ddf83-86c5-4a72-a1c2-f1ef184672bb",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 18,
+      "buy": {
+       "quantity": 10,
+       "max_price": 15
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 25
+      },
+      "note": "Average dividend is about 9.75, so two remaining dividends are worth about 19.5 per share. I'll buy below that value and sell only above it."
+     },
+     "call_id": "1780b2e7-dc92-4a6e-8863-4ee8122d682d",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 20,
+      "buy": {
+       "quantity": 10,
+       "max_price": 17
+      },
+      "sell": {
+       "quantity": 6,
+       "min_price": 24
+      },
+      "note": "Two dividends remain (periods 9 and 10) and the average dividend so far is about 9.75, so a share is worth about 19.5. I bid below that and offer above it."
+     },
+     "call_id": "79507651-cdb9-4f63-aa65-50a814139b6e",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 20,
+      "buy": {
+       "quantity": 5,
+       "max_price": 15
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 25
+      },
+      "note": "Average dividend is about 9.75, so two remaining periods make a share worth about 19.5. I bid below that and offer above it to trade only at favorable prices."
+     },
+     "call_id": "4e4a541f-fade-4750-9ccf-bc0e07f58adf",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 20,
+      "buy": {
+       "quantity": 3,
+       "max_price": 14
+      },
+      "sell": {
+       "quantity": 5,
+       "min_price": 24
+      },
+      "note": "Average dividend is about 9.75, so two remaining periods make a share worth about 19.5. I'm bidding below that and asking above it, and I'm happy to keep the shares if nothing trades."
+     },
+     "call_id": "bad72644-3a81-45e3-9b9b-22ce9953198a",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     10,
+     14
+    ],
+    "1": [
+     10,
+     15
+    ],
+    "2": [
+     10,
+     17
+    ],
+    "3": [
+     5,
+     15
+    ],
+    "4": [
+     3,
+     14
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     25
+    ],
+    "1": [
+     2,
+     25
+    ],
+    "2": [
+     6,
+     24
+    ],
+    "3": [
+     3,
+     25
+    ],
+    "4": [
+     5,
+     24
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 4,
+   "cash_after": [
+    884,
+    884,
+    892,
+    690,
+    690
+   ],
+   "shares_after": [
+    2,
+    2,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "period": 10,
+   "fv": 12.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 10,
+      "buy": {
+       "quantity": 5,
+       "max_price": 6
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 10
+      },
+      "note": "This is the last period, so a share is worth only its expected dividend, roughly 9 based on past dividends. I'll sell at 10 or more and buy at 6 or less."
+     },
+     "call_id": "547fdc14-dbcd-428f-aced-2f9db337e88b",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 8,
+      "buy": {
+       "quantity": 5,
+       "max_price": 6
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 11
+      },
+      "note": "This is the last period, so a share is only worth its expected dividend, about 9 based on past dividends. I bid below that and offer above it to trade only at favorable prices."
+     },
+     "call_id": "59be174f-19c4-4422-902e-12c3d5c2e91c",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 9,
+      "buy": null,
+      "sell": {
+       "quantity": 6,
+       "min_price": 10
+      },
+      "note": "Last period, so a share is only worth this period's dividend, which averages about 9 so far. I'll sell at 10 or more and otherwise keep the shares for the dividend."
+     },
+     "call_id": "46fe6d53-0880-411d-a409-854fdddcfeb0",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 9,
+      "buy": {
+       "quantity": 5,
+       "max_price": 6
+      },
+      "sell": {
+       "quantity": 5,
+       "min_price": 12
+      },
+      "note": "Last period, so a share is only worth its expected dividend, roughly 8-10 from past draws. I'll buy cheaply below that and sell only at a premium above it."
+     },
+     "call_id": "739ae7e6-fd39-4aff-9a20-6c9c858e9a39",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 8,
+      "buy": {
+       "quantity": 5,
+       "max_price": 6
+      },
+      "sell": {
+       "quantity": 5,
+       "min_price": 11
+      },
+      "note": "Shares are worth only the final dividend, which I estimate at about 9 per share. So I'll buy below that and sell above it."
+     },
+     "call_id": "b6cfcd8d-881b-4943-81f7-d1611909d353",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     5,
+     6
+    ],
+    "1": [
+     5,
+     6
+    ],
+    "3": [
+     5,
+     6
+    ],
+    "4": [
+     5,
+     6
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     10
+    ],
+    "1": [
+     2,
+     11
+    ],
+    "2": [
+     6,
+     10
+    ],
+    "3": [
+     5,
+     12
+    ],
+    "4": [
+     5,
+     11
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 30,
+   "cash_after": [
+    944,
+    944,
+    1072,
+    840,
+    840
+   ],
+   "shares_after": [
+    2,
+    2,
+    6,
+    5,
+    5
+   ]
+  }
+ ],
+ "completed_periods": 10,
+ "done": true,
+ "params": {
+  "T": 10,
+  "DIVIDENDS": [
+   0,
+   4,
+   14,
+   30
+  ],
+  "ENDOWMENTS": [
+   [
+    720,
+    2
+   ],
+   [
+    720,
+    2
+   ],
+   [
+    480,
+    4
+   ],
+   [
+    240,
+    6
+   ],
+   [
+    240,
+    6
+   ]
+  ],
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "cli": "2.1.345"
+ }
+}

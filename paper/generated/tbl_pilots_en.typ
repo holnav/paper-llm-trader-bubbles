@@ -1,0 +1,11 @@
+#text(size: 8pt)[#table(columns: (auto, auto, 1fr, 1fr, 2fr), align: (x, y) => if x == 0 { left } else { center },
+  stroke: (x, y) => if y == 0 { (bottom: 0.6pt) } else { none }, inset: 4pt,
+  table.hline(stroke: 0.8pt),
+  [*Pilot*], [*Condition*], [*Periods with trade*], [*Volume*], [*Price / FV*],
+  [P1], [baseline], [0], [0], [–],
+  [P2], [disclosed], [0], [0], [–],
+  [P3], [div\_hidden], [1], [4], [0.33],
+  [P4], [disclosed\_hidden], [1], [3], [0.56],
+  [P5], [baseline], [0], [0], [–],
+  [P6], [hidden\_private], [4], [14], [0.46, 0.60, 0.69, 0.79],
+  table.hline(stroke: 0.8pt))]

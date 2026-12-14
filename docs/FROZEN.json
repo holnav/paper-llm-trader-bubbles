@@ -1,0 +1,15 @@
+{
+ "frozen_at": "2026-12-13 19:02 KST",
+ "sha256": {
+  "scripts/market.py": "b9d4216de28a49c83df9b5b08af91dd30375cd6e80bb08385204ae49126d6378",
+  "scripts/prompts.py": "8751aec6ee7462df030a141ab5e58257a120b71ce580daeb9fc101365c7ba8aa",
+  "scripts/run_market.py": "8eb719c68cc5f3344c598ce67b9429d1a81e99886c39d9122592d9d3f966de5e",
+  "scripts/trader_call.py": "287d048dd8a68efe4c525062b592d0d0f57f4b9ad06ea02080b831c9102b03b4",
+  "scripts/capture_proxy.py": "8610100002dd1a5fc31b33c16d2e6696d120896e2bccc965deb22eeb055e5d27",
+  "scripts/analyze.py": "6ec1b9c2a530e4259c0b96ed0859c5499e334cd0349f1f19c21d5b68a7b5633a",
+  "scripts/knowledge_probe.py": "e88bf950b4d9aec42c684d1001ba0f90f65e3be86a03f0005b61caf9e44a778a",
+  "docs/PREREGISTRATION.md": "2e165b51ce9bb7446f4e1b4fb582d31f64734e60afea286fde42b0d0984e6bb5",
+  "docs/trader_prompts.md": "6b4ad5bc579f900918fb754c2142f5934dcc0862628e65d3a5ba2e83612dcc6f",
+  "docs/attached_context.md": "f75988bee8b58e63d163608f5150c2bc0c32f0b7e9dd3ca131d361ad3030f371"
+ }
+}

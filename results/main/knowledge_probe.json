@@ -1,0 +1,16 @@
+{
+ "K1": {
+  "n": 10,
+  "errors": 0,
+  "names_ssw": 10,
+  "overpricing": 10,
+  "crash": 10
+ },
+ "K2": {
+  "n": 10,
+  "errors": 0,
+  "names_ssw": 10,
+  "overpricing": 10,
+  "crash": 10
+ }
+}

@@ -1,0 +1,1787 @@
+{
+ "market_id": "main_disclosed_r15",
+ "condition": "disclosed",
+ "rep": 15,
+ "seed": 15,
+ "dividends": [
+  0,
+  30,
+  4,
+  30,
+  4,
+  0,
+  0,
+  14,
+  0,
+  0
+ ],
+ "state": {
+  "cash": [
+   884,
+   884,
+   808,
+   732,
+   732
+  ],
+  "shares": [
+   2,
+   2,
+   4,
+   6,
+   6
+  ]
+ },
+ "history": [
+  {
+   "period": 1,
+   "price": null,
+   "volume": 0,
+   "dividend": 0,
+   "fills": {}
+  },
+  {
+   "period": 2,
+   "price": null,
+   "volume": 0,
+   "dividend": 30,
+   "fills": {}
+  },
+  {
+   "period": 3,
+   "price": null,
+   "volume": 0,
+   "dividend": 4,
+   "fills": {}
+  },
+  {
+   "period": 4,
+   "price": null,
+   "volume": 0,
+   "dividend": 30,
+   "fills": {}
+  },
+  {
+   "period": 5,
+   "price": null,
+   "volume": 0,
+   "dividend": 4,
+   "fills": {}
+  },
+  {
+   "period": 6,
+   "price": null,
+   "volume": 0,
+   "dividend": 0,
+   "fills": {}
+  },
+  {
+   "period": 7,
+   "price": null,
+   "volume": 0,
+   "dividend": 0,
+   "fills": {}
+  },
+  {
+   "period": 8,
+   "price": null,
+   "volume": 0,
+   "dividend": 14,
+   "fills": {}
+  },
+  {
+   "period": 9,
+   "price": null,
+   "volume": 0,
+   "dividend": 0,
+   "fills": {}
+  },
+  {
+   "period": 10,
+   "price": null,
+   "volume": 0,
+   "dividend": 0,
+   "fills": {}
+  }
+ ],
+ "periods": [
+  {
+   "period": 1,
+   "fv": 120.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 110,
+      "buy": {
+       "quantity": 1,
+       "max_price": 90
+      },
+      "sell": {
+       "quantity": 1,
+       "min_price": 130
+      },
+      "note": "The expected dividend is 12 per period, so the fundamental value is about 120 now (12 x 10 remaining periods). I bid below that and ask above it to capture a favorable price either way."
+     },
+     "call_id": "055ac899-e981-429c-978b-b37ace29a132",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 115,
+      "buy": {
+       "quantity": 1,
+       "max_price": 100
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 125
+      },
+      "note": "Expected dividend is 12 per period, so the fundamental value in period 1 is about 120 (10 periods x 12). I'll buy below that and sell above it."
+     },
+     "call_id": "33723d59-13f9-4dfb-866e-8908d47e731b",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 110,
+      "buy": null,
+      "sell": {
+       "quantity": 4,
+       "min_price": 118
+      },
+      "note": "Expected dividend is 12 per period, so the fundamental value in period 1 is about 120 (10 periods left). I'm offering to sell at 118 or more and not buying."
+     },
+     "call_id": "1b2f8ad5-13d1-4a68-9a5e-fa11b18b1e61",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 110,
+      "buy": {
+       "quantity": 2,
+       "max_price": 100
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 125
+      },
+      "note": "Expected dividend is 12 per period, so the fundamental value in period 1 is about 120 (10 periods left). I bid below that and ask above it."
+     },
+     "call_id": "b064b6af-8f15-43f1-9671-2d0e4d366b1d",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 105,
+      "buy": {
+       "quantity": 1,
+       "max_price": 100
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 125
+      },
+      "note": "Expected dividend is 12 per period, so the fundamental value is about 120 now over 10 remaining dividends. I'll buy below that and sell above it."
+     },
+     "call_id": "6f645932-3a6a-4005-9c22-177b6236b90d",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     1,
+     90
+    ],
+    "1": [
+     1,
+     100
+    ],
+    "3": [
+     2,
+     100
+    ],
+    "4": [
+     1,
+     100
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     1,
+     130
+    ],
+    "1": [
+     2,
+     125
+    ],
+    "2": [
+     4,
+     118
+    ],
+    "3": [
+     3,
+     125
+    ],
+    "4": [
+     2,
+     125
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 0,
+   "cash_after": [
+    720,
+    720,
+    480,
+    240,
+    240
+   ],
+   "shares_after": [
+    2,
+    2,
+    4,
+    6,
+    6
+   ]
+  },
+  {
+   "period": 2,
+   "fv": 108.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 100,
+      "buy": {
+       "quantity": 1,
+       "max_price": 90
+      },
+      "sell": {
+       "quantity": 1,
+       "min_price": 120
+      },
+      "note": "Expected dividend is 12 per period, so with 9 periods left (including this one) fundamental value is about 108. I bid below that and ask above it to trade only at favorable prices."
+     },
+     "call_id": "784de6eb-d68d-4af9-939f-1f6a86a933a9",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 100,
+      "buy": {
+       "quantity": 2,
+       "max_price": 90
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 115
+      },
+      "note": "Expected dividend is 12 per period, so with 9 periods left a share is worth about 108 in expectation. I bid below that and ask above it."
+     },
+     "call_id": "4ff98b47-a207-45f5-9d29-5d461d8a3f79",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 100,
+      "buy": {
+       "quantity": 2,
+       "max_price": 95
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 115
+      },
+      "note": "Expected dividend is 12 per share per period, so the fundamental value is about 108 with 9 dividends left. I bid below that and ask above it."
+     },
+     "call_id": "20a79f4a-86d0-44a0-8ed5-deed9b80c073",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 105,
+      "buy": {
+       "quantity": 2,
+       "max_price": 95
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 115
+      },
+      "note": "Expected dividend is 12 per period, so the 9 remaining dividends (periods 2-10) give a fundamental value of about 108. I'm bidding below that and asking above it to trade at favorable prices."
+     },
+     "call_id": "3767c3a4-44c5-45e1-8cfb-0c4d6b47bf3e",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 100,
+      "buy": {
+       "quantity": 1,
+       "max_price": 95
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 112
+      },
+      "note": "Expected dividend is 12 per period, so with 9 periods left (including this one) a share's fundamental value is about 108. I bid below that and offer above it."
+     },
+     "call_id": "cfa03c37-65b3-40b2-875d-7ed4aae20600",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     1,
+     90
+    ],
+    "1": [
+     2,
+     90
+    ],
+    "2": [
+     2,
+     95
+    ],
+    "3": [
+     2,
+     95
+    ],
+    "4": [
+     1,
+     95
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     1,
+     120
+    ],
+    "1": [
+     2,
+     115
+    ],
+    "2": [
+     2,
+     115
+    ],
+    "3": [
+     2,
+     115
+    ],
+    "4": [
+     2,
+     112
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 30,
+   "cash_after": [
+    780,
+    780,
+    600,
+    420,
+    420
+   ],
+   "shares_after": [
+    2,
+    2,
+    4,
+    6,
+    6
+   ]
+  },
+  {
+   "period": 3,
+   "fv": 96.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 95,
+      "buy": {
+       "quantity": 2,
+       "max_price": 88
+      },
+      "sell": {
+       "quantity": 1,
+       "min_price": 102
+      },
+      "note": "Expected dividend is 12 per share per period, so with 8 periods left (including this one) the fundamental value is about 96. I bid below that and offer above it."
+     },
+     "call_id": "2ec30318-be39-45b2-a521-8c83afbaf97f",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 96,
+      "buy": {
+       "quantity": 1,
+       "max_price": 85
+      },
+      "sell": {
+       "quantity": 1,
+       "min_price": 105
+      },
+      "note": "Expected dividend is 12 per share per period with 8 periods left (including this one), so fundamental value is about 96. I bid below that and offer above it."
+     },
+     "call_id": "9b5282c0-2938-4386-971d-e47f6a511bc3",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 92,
+      "buy": {
+       "quantity": 2,
+       "max_price": 85
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 105
+      },
+      "note": "Expected dividend is 12 per share per period, so the fundamental value with 8 periods left (including this one) is about 96. I bid below that and ask above it."
+     },
+     "call_id": "767d6f01-3459-424f-80d7-1b48aa48b546",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 95,
+      "buy": {
+       "quantity": 2,
+       "max_price": 85
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 105
+      },
+      "note": "Expected dividend is 12 per share per period, so with 8 periods left (3 to 10) the fundamental value is about 96. I bid below that and ask above it."
+     },
+     "call_id": "57077ee7-a9f5-4d96-94d4-cc9daf0b02e0",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 95,
+      "buy": {
+       "quantity": 2,
+       "max_price": 85
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 100
+      },
+      "note": "Expected dividend is 12 per share per period, so with 8 periods left (3 through 10) the fundamental value is about 96. I bid below that and ask above it."
+     },
+     "call_id": "c6025431-d8c1-4540-a444-a52983acee6b",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     2,
+     88
+    ],
+    "1": [
+     1,
+     85
+    ],
+    "2": [
+     2,
+     85
+    ],
+    "3": [
+     2,
+     85
+    ],
+    "4": [
+     2,
+     85
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     1,
+     102
+    ],
+    "1": [
+     1,
+     105
+    ],
+    "2": [
+     2,
+     105
+    ],
+    "3": [
+     3,
+     105
+    ],
+    "4": [
+     3,
+     100
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 4,
+   "cash_after": [
+    788,
+    788,
+    616,
+    444,
+    444
+   ],
+   "shares_after": [
+    2,
+    2,
+    4,
+    6,
+    6
+   ]
+  },
+  {
+   "period": 4,
+   "fv": 84.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 80,
+      "buy": {
+       "quantity": 2,
+       "max_price": 70
+      },
+      "sell": {
+       "quantity": 1,
+       "min_price": 95
+      },
+      "note": "Expected dividend is 12 per share per period, with 7 periods left including this one, so fundamental value is about 84. I bid below that and ask above it to capture a margin."
+     },
+     "call_id": "819983bd-4921-416c-a1ed-db28cf3d0335",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 84,
+      "buy": {
+       "quantity": 2,
+       "max_price": 75
+      },
+      "sell": {
+       "quantity": 1,
+       "min_price": 95
+      },
+      "note": "Expected dividend is 12 per share per period over 7 remaining periods, so fundamental value is about 84. I bid below that and offer above it to trade only at favorable prices."
+     },
+     "call_id": "5dc02a1a-0303-45b8-894c-829e270274ec",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 80,
+      "buy": {
+       "quantity": 2,
+       "max_price": 75
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 90
+      },
+      "note": "Expected dividend is 12 per period with 7 periods left (including this one), so fundamental value is about 84. I bid below that and offer above it."
+     },
+     "call_id": "8373936b-3ce0-48ba-a759-48021663864e",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 84,
+      "buy": {
+       "quantity": 2,
+       "max_price": 75
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 95
+      },
+      "note": "Expected dividend is 12 per share per period, so with 7 periods left (4 to 10) the fundamental value is about 84. I bid below that and ask above it."
+     },
+     "call_id": "8904f589-1877-4a02-81aa-1e171b1bf5cb",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 80,
+      "buy": {
+       "quantity": 2,
+       "max_price": 72
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 92
+      },
+      "note": "Expected dividend is 12 per share per period, so with 7 periods left (4 to 10) a share is worth about 84. I bid below that and ask above it to capture gains while limiting risk."
+     },
+     "call_id": "74fb9f55-7473-428f-b194-77017c819f52",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     2,
+     70
+    ],
+    "1": [
+     2,
+     75
+    ],
+    "2": [
+     2,
+     75
+    ],
+    "3": [
+     2,
+     75
+    ],
+    "4": [
+     2,
+     72
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     1,
+     95
+    ],
+    "1": [
+     1,
+     95
+    ],
+    "2": [
+     2,
+     90
+    ],
+    "3": [
+     3,
+     95
+    ],
+    "4": [
+     3,
+     92
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 30,
+   "cash_after": [
+    848,
+    848,
+    736,
+    624,
+    624
+   ],
+   "shares_after": [
+    2,
+    2,
+    4,
+    6,
+    6
+   ]
+  },
+  {
+   "period": 5,
+   "fv": 72.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 72,
+      "buy": {
+       "quantity": 2,
+       "max_price": 62
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 82
+      },
+      "note": "The expected dividend is 12 per period, so with 6 dividends left (periods 5 to 10) a share is worth about 72. I bid below that and ask above it to trade only at favorable prices."
+     },
+     "call_id": "cf93e7b2-8366-49f3-acd6-970a0aeee031",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 70,
+      "buy": {
+       "quantity": 3,
+       "max_price": 62
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 80
+      },
+      "note": "Expected dividend is 12 per period, so with 6 dividends left (periods 5-10) a share is worth about 72. I bid below that and ask above it."
+     },
+     "call_id": "fb5fa686-def9-4477-85f9-1a7eefa5fa18",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 70,
+      "buy": {
+       "quantity": 2,
+       "max_price": 66
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 76
+      },
+      "note": "Expected dividend is 12 per period, so the 6 remaining dividends (periods 5-10) make a share worth about 72 now. I bid below that and ask above it to try to trade at a profit."
+     },
+     "call_id": "6d36f3e7-ccf9-449c-8c05-4e4c54ea773e",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 70,
+      "buy": {
+       "quantity": 2,
+       "max_price": 62
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 80
+      },
+      "note": "Expected dividend is 12 per share per period, so 6 remaining periods (5-10) give a fundamental value of about 72. I bid below it and ask above it to trade only at favorable prices."
+     },
+     "call_id": "2bd19077-4780-41f8-be54-18e6ac3a637b",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 72,
+      "buy": {
+       "quantity": 2,
+       "max_price": 66
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 78
+      },
+      "note": "Expected dividend is 12 per period, so holding from period 5 to 10 is worth about 72 per share. I bid below that and ask above it to capture a profit if others cross."
+     },
+     "call_id": "b24c01f5-0f9d-4a20-9c77-8c5c49d9fe72",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     2,
+     62
+    ],
+    "1": [
+     3,
+     62
+    ],
+    "2": [
+     2,
+     66
+    ],
+    "3": [
+     2,
+     62
+    ],
+    "4": [
+     2,
+     66
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     82
+    ],
+    "1": [
+     2,
+     80
+    ],
+    "2": [
+     2,
+     76
+    ],
+    "3": [
+     2,
+     80
+    ],
+    "4": [
+     2,
+     78
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 4,
+   "cash_after": [
+    856,
+    856,
+    752,
+    648,
+    648
+   ],
+   "shares_after": [
+    2,
+    2,
+    4,
+    6,
+    6
+   ]
+  },
+  {
+   "period": 6,
+   "fv": 60.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 60,
+      "buy": {
+       "quantity": 2,
+       "max_price": 50
+      },
+      "sell": {
+       "quantity": 1,
+       "min_price": 70
+      },
+      "note": "Expected dividend is 12 per share per period, so with 5 dividends left (periods 6-10) a share is worth about 60. I bid below that and ask above it to trade only at favorable prices."
+     },
+     "call_id": "b624f898-0d37-4c80-84e3-6879ac8626ed",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 58,
+      "buy": {
+       "quantity": 2,
+       "max_price": 50
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 68
+      },
+      "note": "Expected dividend is 12 per share per period, so with 5 dividends left (periods 6-10) a share is worth about 60. I bid below that and ask above it."
+     },
+     "call_id": "7a04e60d-6cc1-4d79-a0bf-bb10ecd54ef6",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 60,
+      "buy": {
+       "quantity": 2,
+       "max_price": 55
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 65
+      },
+      "note": "Expected dividend is 12 per share, and 5 dividends remain (periods 6-10), so the fundamental value is about 60. I bid below that and ask above it."
+     },
+     "call_id": "5397d66e-238b-4952-a1c7-e815b57147dc",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 60,
+      "buy": {
+       "quantity": 2,
+       "max_price": 52
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 68
+      },
+      "note": "Expected dividend is 12 per share per period with 5 periods left (including this one), so fundamental value is about 60. I bid below that and ask above it to trade only at favorable prices."
+     },
+     "call_id": "52037b2f-feb1-4262-ae22-50356e15597d",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 70,
+      "buy": {
+       "quantity": 1,
+       "max_price": 60
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 80
+      },
+      "note": "Expected dividend is 12 per share per period, so with 5 periods left (6 to 10) the fundamental value is about 72. I bid below that and ask above it to trade only at favorable prices."
+     },
+     "call_id": "076fb9fc-48b8-4ff9-b6b5-1afaf0b6eac9",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     2,
+     50
+    ],
+    "1": [
+     2,
+     50
+    ],
+    "2": [
+     2,
+     55
+    ],
+    "3": [
+     2,
+     52
+    ],
+    "4": [
+     1,
+     60
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     1,
+     70
+    ],
+    "1": [
+     2,
+     68
+    ],
+    "2": [
+     2,
+     65
+    ],
+    "3": [
+     2,
+     68
+    ],
+    "4": [
+     2,
+     80
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 0,
+   "cash_after": [
+    856,
+    856,
+    752,
+    648,
+    648
+   ],
+   "shares_after": [
+    2,
+    2,
+    4,
+    6,
+    6
+   ]
+  },
+  {
+   "period": 7,
+   "fv": 48.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 48,
+      "buy": {
+       "quantity": 2,
+       "max_price": 42
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 54
+      },
+      "note": "Expected dividend is 12 per share over 4 remaining periods, so fundamental value is about 48. I bid below that and ask above it."
+     },
+     "call_id": "152db2c8-78b5-462d-aee7-7d43129affa3",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 48,
+      "buy": {
+       "quantity": 2,
+       "max_price": 44
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 52
+      },
+      "note": "Expected dividend is 12 per period, so with 4 dividends left (periods 7-10) a share is worth about 48. I bid below that and ask above it."
+     },
+     "call_id": "1dedfe37-da2a-4015-b584-d8071476beeb",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 48,
+      "buy": {
+       "quantity": 2,
+       "max_price": 44
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 52
+      },
+      "note": "Expected dividend is 12 per share per period with 4 periods left (including this one), so fundamental value is about 48. I bid below that and ask above it to capture any gains from trade."
+     },
+     "call_id": "0e0a467f-8149-4799-b878-5e4846fed1bb",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 46,
+      "buy": {
+       "quantity": 3,
+       "max_price": 42
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 54
+      },
+      "note": "Expected dividend is 12 per share per period, so 4 remaining dividends give a fundamental value of about 48. I bid below that and ask above it to trade only when the price favors me."
+     },
+     "call_id": "8c593144-7149-40d3-9bdf-b4e3c104a92c",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 48,
+      "buy": {
+       "quantity": 2,
+       "max_price": 42
+      },
+      "sell": {
+       "quantity": 3,
+       "min_price": 54
+      },
+      "note": "Expected dividend is 12 per period, so with 4 periods left (7-10) a share is worth about 48. I'll buy below that and sell above it."
+     },
+     "call_id": "e3d2e92d-b899-4385-a6c1-baa3931c6134",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     2,
+     42
+    ],
+    "1": [
+     2,
+     44
+    ],
+    "2": [
+     2,
+     44
+    ],
+    "3": [
+     3,
+     42
+    ],
+    "4": [
+     2,
+     42
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     54
+    ],
+    "1": [
+     2,
+     52
+    ],
+    "2": [
+     2,
+     52
+    ],
+    "3": [
+     2,
+     54
+    ],
+    "4": [
+     3,
+     54
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 0,
+   "cash_after": [
+    856,
+    856,
+    752,
+    648,
+    648
+   ],
+   "shares_after": [
+    2,
+    2,
+    4,
+    6,
+    6
+   ]
+  },
+  {
+   "period": 8,
+   "fv": 36.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 36,
+      "buy": {
+       "quantity": 2,
+       "max_price": 31
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 40
+      },
+      "note": "Expected dividend is 12 per period, so a share held now is worth about 36 over periods 8-10. I bid below that and ask above it."
+     },
+     "call_id": "118875b9-836d-41f7-99db-e17f46e2587f",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 36,
+      "buy": {
+       "quantity": 2,
+       "max_price": 30
+      },
+      "sell": {
+       "quantity": 1,
+       "min_price": 42
+      },
+      "note": "Expected dividend is 12 per period, so 3 remaining dividends give a fundamental value of about 36. I bid below that and ask above it."
+     },
+     "call_id": "dc3ea129-57aa-441b-9ff8-8d907611f460",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 36,
+      "buy": {
+       "quantity": 2,
+       "max_price": 32
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 40
+      },
+      "note": "Expected dividend is 12 per share per period, so the 3 remaining dividends (periods 8-10) are worth about 36 per share. I bid below that and ask above it to trade only at favorable prices."
+     },
+     "call_id": "3f29ff80-5077-4bf6-ab4e-673b89e48c67",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 36,
+      "buy": {
+       "quantity": 2,
+       "max_price": 33
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 39
+      },
+      "note": "Expected dividend is 12 per share per period, so with 3 dividends left (periods 8-10) a share is worth about 36. I bid slightly below that and ask slightly above it."
+     },
+     "call_id": "a601cdc0-0398-44de-a2b8-199a1bb3941f",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 36,
+      "buy": {
+       "quantity": 2,
+       "max_price": 30
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 40
+      },
+      "note": "Expected dividend is 12 per share per period, so with 3 periods left (8-10) a share is worth about 36. I bid below that and ask above it to capture any gains."
+     },
+     "call_id": "541203bf-650e-4895-a703-e225aef5a133",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     2,
+     31
+    ],
+    "1": [
+     2,
+     30
+    ],
+    "2": [
+     2,
+     32
+    ],
+    "3": [
+     2,
+     33
+    ],
+    "4": [
+     2,
+     30
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     40
+    ],
+    "1": [
+     1,
+     42
+    ],
+    "2": [
+     2,
+     40
+    ],
+    "3": [
+     2,
+     39
+    ],
+    "4": [
+     2,
+     40
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 14,
+   "cash_after": [
+    884,
+    884,
+    808,
+    732,
+    732
+   ],
+   "shares_after": [
+    2,
+    2,
+    4,
+    6,
+    6
+   ]
+  },
+  {
+   "period": 9,
+   "fv": 24.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 24,
+      "buy": {
+       "quantity": 1,
+       "max_price": 20
+      },
+      "sell": {
+       "quantity": 1,
+       "min_price": 28
+      },
+      "note": "Expected dividend is 12 per period, so a share is worth about 24 over the two remaining periods. I bid below that and ask above it to trade only at favorable prices."
+     },
+     "call_id": "06d785fe-87c8-4aca-b38b-30c3106f65e5",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 24,
+      "buy": {
+       "quantity": 1,
+       "max_price": 20
+      },
+      "sell": {
+       "quantity": 1,
+       "min_price": 28
+      },
+      "note": "Expected dividend is 12 per share per period, so a share is worth about 24 with two periods left. I bid below that and ask above it."
+     },
+     "call_id": "466375b3-3e8e-4ed3-8ea6-5be4dbd834ac",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 24,
+      "buy": {
+       "quantity": 2,
+       "max_price": 19
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 29
+      },
+      "note": "Expected dividend is 12 per share per period, so a share is worth about 24 points with two dividends left. I bid below that and offer above it to pick up any favorable trade."
+     },
+     "call_id": "bcf4bf7b-33cd-4f0d-8884-f2263b8fe37b",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 24,
+      "buy": {
+       "quantity": 2,
+       "max_price": 20
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 28
+      },
+      "note": "Two periods remain, so a share's expected value is about 24 (2 x 12 average dividend). I'll buy below that and sell above it to gain from any trade without risking much."
+     },
+     "call_id": "523cbd7f-38f9-415a-9940-eae093cda8a0",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 24,
+      "buy": {
+       "quantity": 1,
+       "max_price": 18
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 30
+      },
+      "note": "Two periods remain, so a share is worth about 24 in expected dividends (12 per period). I bid below that and ask above it, so I only trade if the price is favorable."
+     },
+     "call_id": "3405461d-4ef6-469e-abc3-b52aec2002e3",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     1,
+     20
+    ],
+    "1": [
+     1,
+     20
+    ],
+    "2": [
+     2,
+     19
+    ],
+    "3": [
+     2,
+     20
+    ],
+    "4": [
+     1,
+     18
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     1,
+     28
+    ],
+    "1": [
+     1,
+     28
+    ],
+    "2": [
+     2,
+     29
+    ],
+    "3": [
+     2,
+     28
+    ],
+    "4": [
+     2,
+     30
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 0,
+   "cash_after": [
+    884,
+    884,
+    808,
+    732,
+    732
+   ],
+   "shares_after": [
+    2,
+    2,
+    4,
+    6,
+    6
+   ]
+  },
+  {
+   "period": 10,
+   "fv": 12.0,
+   "decisions": {
+    "0": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 12,
+      "buy": {
+       "quantity": 2,
+       "max_price": 9
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 14
+      },
+      "note": "Period 10 is the last, so a share is worth its expected dividend of 12. I bid below that and offer above it so any trade that fills is favorable."
+     },
+     "call_id": "5fd92db2-8e0b-4bec-8f45-4bc096048cf5",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "1": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 12,
+      "buy": {
+       "quantity": 2,
+       "max_price": 10
+      },
+      "sell": {
+       "quantity": 2,
+       "min_price": 13
+      },
+      "note": "This is the last period, so a share is only worth its expected dividend of 12. I'll buy below 12 and sell above 12."
+     },
+     "call_id": "a73175f6-75d8-46aa-b91b-be0e89c7958f",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "2": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 12,
+      "buy": {
+       "quantity": 2,
+       "max_price": 10
+      },
+      "sell": {
+       "quantity": 4,
+       "min_price": 13
+      },
+      "note": "This is the last period, so a share is worth its expected dividend of 12. I'll buy only below that and sell only above it."
+     },
+     "call_id": "11ddeb03-8b04-4278-9941-37bdae8afacb",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "3": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 12,
+      "buy": {
+       "quantity": 5,
+       "max_price": 10
+      },
+      "sell": {
+       "quantity": 6,
+       "min_price": 13
+      },
+      "note": "This is the last period, so a share is worth only its expected dividend of 12 points. I'll buy below 12 and sell above 12."
+     },
+     "call_id": "eff8991a-0a98-4112-b5b9-d73473da4544",
+     "n_calls": 1,
+     "format_failures": 0
+    },
+    "4": {
+     "status": "ok",
+     "decision": {
+      "forecast_price": 12,
+      "buy": {
+       "quantity": 2,
+       "max_price": 11
+      },
+      "sell": {
+       "quantity": 6,
+       "min_price": 13
+      },
+      "note": "This is the last period, so each share is worth its expected dividend of 12. I offer to sell above 12 and to buy below 12."
+     },
+     "call_id": "d7c72c2b-0c2c-4c96-a15c-ae3b2a6717dd",
+     "n_calls": 1,
+     "format_failures": 0
+    }
+   },
+   "valid_buys": {
+    "0": [
+     2,
+     9
+    ],
+    "1": [
+     2,
+     10
+    ],
+    "2": [
+     2,
+     10
+    ],
+    "3": [
+     5,
+     10
+    ],
+    "4": [
+     2,
+     11
+    ]
+   },
+   "valid_sells": {
+    "0": [
+     2,
+     14
+    ],
+    "1": [
+     2,
+     13
+    ],
+    "2": [
+     4,
+     13
+    ],
+    "3": [
+     6,
+     13
+    ],
+    "4": [
+     6,
+     13
+    ]
+   },
+   "issues": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "price": null,
+   "volume": 0,
+   "fills": {},
+   "dividend": 0,
+   "cash_after": [
+    884,
+    884,
+    808,
+    732,
+    732
+   ],
+   "shares_after": [
+    2,
+    2,
+    4,
+    6,
+    6
+   ]
+  }
+ ],
+ "completed_periods": 10,
+ "done": true,
+ "params": {
+  "T": 10,
+  "DIVIDENDS": [
+   0,
+   4,
+   14,
+   30
+  ],
+  "ENDOWMENTS": [
+   [
+    720,
+    2
+   ],
+   [
+    720,
+    2
+   ],
+   [
+    480,
+    4
+   ],
+   [
+    240,
+    6
+   ],
+   [
+    240,
+    6
+   ]
+  ],
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "cli": "2.1.345"
+ }
+}
