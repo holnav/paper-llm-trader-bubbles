@@ -25,4 +25,5 @@ for f in sorted(glob.glob(os.path.join(ROOT, "runs", "main", "*.json"))):
         os.symlink(os.path.relpath(f, INP), os.path.join(INP, os.path.basename(f)))
         n += 1
 assert n == 48, n
-analyze.main(INP, OUT)
+os.chdir(ROOT)  # results.json must list relative paths, not the local home folder
+analyze.main(os.path.relpath(INP, ROOT), OUT)
